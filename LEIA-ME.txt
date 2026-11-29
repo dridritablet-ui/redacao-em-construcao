@@ -1,0 +1,17 @@
+REDAÇÃO EM CONSTRUÇÃO
+
+Arquivos:
+- index.html: estrutura do aplicativo
+- styles.css: identidade visual responsiva
+- data.js: cronograma com 20 módulos
+- app.js: navegação, progresso, anotações, repertórios e redações
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Crie um repositório público chamado redacao-em-construcao.
+2. Extraia este ZIP.
+3. Envie os arquivos diretamente para a raiz do repositório (não envie a pasta externa).
+4. Faça Commit changes.
+5. Em Settings > Pages, selecione Deploy from a branch, branch main e pasta /(root).
+6. Aguarde a publicação.
+
+O progresso, anotações, repertórios e textos são salvos no armazenamento local do navegador/dispositivo. Faça cópias de segurança dos textos importantes.

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8e8ef"><title>Redação em Construção</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">✎</div><div><strong>Redação</strong><span>EM CONSTRUÇÃO</span></div></div>
+  <nav>
+    <button class="nav active" data-view="home">⌂ <span>Início</span></button>
+    <button class="nav" data-view="schedule">▤ <span>Cronograma</span></button>
+    <button class="nav" data-view="repertoire">✧ <span>Banco de repertórios</span></button>
+    <button class="nav" data-view="notebook">▧ <span>Meu caderno</span></button>
+    <button class="nav" data-view="practice">✎ <span>Prática de redação</span></button>
+    <button class="nav" data-view="review">✓ <span>Revisão</span></button>
+    <button class="nav" data-view="library">▣ <span>Biblioteca</span></button>
+  </nav>
+  <div class="sidebar-note">Um texto de cada vez.<br><b>Uma ideia mais clara a cada estudo.</b></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><span class="eyebrow">SEU ESPAÇO DE APRENDIZAGEM</span><h1 id="pageTitle">Início</h1></div><div class="date" id="today"></div></header>
+<section id="home" class="view active">
+  <div class="hero"><div><span class="eyebrow">ESCRITA • ARGUMENTAÇÃO • AUTONOMIA</span><h2>Suas ideias merecem<br><em>ser bem construídas.</em></h2><p>Um percurso completo para desenvolver leitura crítica, repertório e domínio da escrita.</p><button class="primary" data-go="schedule">Explorar cronograma <span>→</span></button></div><div class="hero-mark">“</div></div>
+  <div class="stats"><article><span>MÓDULOS</span><strong id="moduleCount">20</strong><small>do fundamento ao avançado</small></article><article><span>ASSUNTOS</span><strong id="topicCount">—</strong><small>para estudar no seu ritmo</small></article><article><span>CONCLUÍDOS</span><strong id="doneCount">0</strong><small>assuntos marcados</small></article><article><span>PROGRESSO</span><strong id="percent">0%</strong><small>do cronograma completo</small></article></div>
+  <div class="section-head"><div><span class="eyebrow">SEU PERCURSO</span><h3>Continue de onde parou</h3></div><button class="text-button" data-go="schedule">Ver tudo →</button></div>
+  <div id="homeModules" class="module-grid"></div>
+</section>
+<section id="schedule" class="view"><div class="intro"><span class="eyebrow">PLANO DE ESTUDOS</span><h2>Cronograma completo</h2><p>Avance assunto por assunto. Marque o que estudou e acompanhe sua evolução.</p></div><div class="toolbar"><input id="searchTopic" placeholder="Buscar módulo ou assunto…"><span id="scheduleProgress"></span></div><div id="moduleList" class="module-list"></div></section>
+<section id="repertoire" class="view"><div class="intro"><span class="eyebrow">AMPLIE SEU ARGUMENTO</span><h2>Banco de repertórios</h2><p>Registre referências e, principalmente, como elas podem sustentar uma ideia.</p></div><div class="two-col"><div class="panel"><h3>Novo repertório</h3><label>Referência<input id="repName" placeholder="Ex.: Constituição Federal de 1988"></label><label>Área<select id="repArea"><option>História</option><option>Filosofia</option><option>Sociologia</option><option>Literatura</option><option>Ciência</option><option>Cinema e cultura</option><option>Dados e pesquisas</option><option>Outro</option></select></label><label>Ideia principal<textarea id="repIdea" placeholder="Qual conceito, acontecimento ou argumento essa referência apresenta?"></textarea></label><label>Como posso utilizá-la?<textarea id="repUse" placeholder="Relacione a referência a possíveis temas e teses."></textarea></label><button class="primary" id="saveRep">Salvar repertório</button></div><div class="panel"><h3>Minhas referências</h3><div id="repList" class="saved-list"></div></div></div></section>
+<section id="notebook" class="view"><div class="intro"><span class="eyebrow">SEU ESPAÇO DE REGISTRO</span><h2>Meu caderno</h2><p>Anote conceitos, dúvidas, observações e aprendizados.</p></div><div class="panel"><label>Título<input id="noteTitle" placeholder="Nome da anotação"></label><label>Anotação<textarea id="noteBody" rows="7" placeholder="Escreva suas anotações…"></textarea></label><button class="primary" id="saveNote">Guardar anotação</button><div id="notesList" class="saved-list"></div></div></section>
+<section id="practice" class="view"><div class="intro"><span class="eyebrow">TRANSFORME CONHECIMENTO EM TEXTO</span><h2>Prática de redação</h2><p>Guarde suas produções, versões e avaliações em um só lugar.</p></div><div class="panel"><label>Tema da redação<input id="essayTheme" placeholder="Digite o tema"></label><label>Texto<textarea id="essayText" rows="12" placeholder="Comece seu rascunho aqui…"></textarea></label><div class="toolbar"><span id="wordCount">0 palavras</span><button class="primary" id="saveEssay">Salvar produção</button></div></div><div id="essayList" class="essay-list"></div></section>
+<section id="review" class="view"><div class="intro"><span class="eyebrow">RELEIA, AVALIE, REESCREVA</span><h2>Revisão</h2><p>Use esta lista ao revisar seus textos. A revisão também faz parte da escrita.</p></div><div class="panel"><h3>Lista de verificação</h3><div id="checklist" class="checklist"></div></div><div class="panel"><h3>Meu desempenho</h3><div id="performance"></div></div></section>
+<section id="library" class="view"><div class="intro"><span class="eyebrow">FONTES PARA ESTUDAR</span><h2>Biblioteca</h2><p>Materiais de referência para aprofundar seus estudos. Confira sempre a edição e as orientações vigentes.</p></div><div class="resource-grid">
+<a class="resource" href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem" target="_blank" rel="noopener"><b>INEP — ENEM</b><span>Informações oficiais sobre a prova e documentos de orientação.</span>Consultar ↗</a>
+<a class="resource" href="https://www.gov.br/inep/pt-br/assuntos/noticias/enem" target="_blank" rel="noopener"><b>INEP — Cartilhas e notícias</b><span>Acompanhe publicações e materiais oficiais.</span>Consultar ↗</a>
+<a class="resource" href="https://vestibular.brasilescola.uol.com.br/enem/" target="_blank" rel="noopener"><b>Brasil Escola — Vestibular</b><span>Conteúdos de apoio sobre redação e preparação.</span>Consultar ↗</a>
+<a class="resource" href="https://www.todamateria.com.br/redacao/" target="_blank" rel="noopener"><b>Toda Matéria — Redação</b><span>Revisão de conceitos, estruturas e gêneros textuais.</span>Consultar ↗</a>
+<a class="resource" href="https://www.academia.org.br/" target="_blank" rel="noopener"><b>Academia Brasileira de Letras</b><span>Referência para língua e literatura.</span>Consultar ↗</a>
+<a class="resource" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener"><b>Constituição Federal</b><span>Fonte primária para estudar direitos e cidadania.</span>Consultar ↗</a>
+</div></section>
+<footer>Redação em Construção <span>Seu conhecimento, em constante desenvolvimento.</span></footer>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
